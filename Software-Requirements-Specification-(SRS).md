@@ -24,12 +24,13 @@ As of now specific shells can not be displayed by simply calling them with their
 4. Donwloading is not possible
 
 3. Use Cases
-|Use Case ID| UC01|
+
+| Use Case ID | UC01|
 | --- | --- |
-|Description| |
-|Involved roles| |
-|System boundary| |
-|Precondition| |
-|Postcondition| |
-|Postcondition on success| |
-|Trigger event| |
+| Description | hallo |
+| Involved roles | hallo |
+| System boundary | hallo |
+| Precondition | hallo |
+| Postcondition | hallo |
+| Postcondition on success |  hallo |
+| Trigger event | hallo |
