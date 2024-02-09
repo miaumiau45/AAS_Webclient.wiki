@@ -49,11 +49,6 @@ As of now specific shells can not be displayed by simply calling them with their
 | Originator | User, HEBOM |
 | Fit Criterion | Bills of material can be accessed or created through the application |
 
-| FR ID | UC05|
-| --- | --- |
-| Description | mkDocs is accessible through the web application|
-| Originator | User, mkDOcs |
-| Fit Criterion | Docs are automatically created and linked to AAS??? |
 
 | NFR ID | UC01|
 | --- | --- |
