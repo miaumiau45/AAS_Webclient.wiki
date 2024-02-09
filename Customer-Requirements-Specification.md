@@ -2,8 +2,8 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
-|   1.1   | 04.11.23   | Ümmühan Ay, Rafael Pernas Sancho  | last for this semester      |
+|   1.0   | 03.11.23   | Jesus   | first one      |
+|   1.1   | 04.11.23   | Herr Jesus  | last for this semester      |
 
 
 # Table of contents
@@ -22,10 +22,6 @@ At the beginning of the project, it was discovered that the server was not worki
 
 # Product Usage
 ## Use Cases
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/43f99651-6996-4020-a89c-381e41fec85a)
-
-<sub> Use Case Diagram </sub>
 
 Following Use Cases are defined for the Improvements:
 
@@ -55,12 +51,6 @@ Following Use Cases are defined for the Improvements:
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | Der Benutzer kann den Nameplate-Generator nach IEC 63365 in die Anwendung integrieren und verbessern. | Die Webapplikation. | Der Nameplate-Generator nach IEC 63365 ist verfügbar und kann in die Anwendung integriert werden. | Der Nameplate-Generator ist erfolgreich in die Anwendung integriert und verbessert. | Entwickler oder Administratoren, die für die Integration und Verbesserung des Generators verantwortlich sind. | Wenn die Integration und Verbesserung des Generators in der Anwendung durchgeführt wird. |
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
-<sub> Languages in the project </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c11c3fd5-4af8-4528-9008-063505fd6dc3)
-<sub> Changing language </sub>
 
 
 ### **<Use Case 5> Unterstützung des Submodells „Hierarchical Structures enabling Bills of Material“**
