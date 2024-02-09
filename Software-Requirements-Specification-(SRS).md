@@ -23,14 +23,54 @@ As of now specific shells can not be displayed by simply calling them with their
 
 4. Donwloading is not possible
 
-3. Use Cases
+3. Functional Requirements
 
-| Use Case ID | UC01|
+| FR ID | UC01|
 | --- | --- |
-| Description | hallo |
-| Involved roles | hallo |
-| System boundary | hallo |
-| Precondition | hallo |
-| Postcondition | hallo |
-| Postcondition on success |  hallo |
-| Trigger event | hallo |
+| Description | User can brows through AAS-list or look for specific AAS with an URL |
+| Originator | User |
+| Fit Criterion | Interface show list of AAS-objects with user can interact with. There is a search bar which takes URLs, fetches Object and is displayed on the interface|
+
+| FR ID | UC2|
+| --- | --- |
+| Description | User can switch between "expert" and "default" mode. |
+| Originator | User |
+| Fit Criterion | Expert-mode show more information when an object is clicked on. Default shows only most important. |
+
+| FR ID | UC03|
+| --- | --- |
+| Description | Namplates can be generated with the "Nameplate Generator" |
+| Originator | User, Nameplate Generator |
+| Fit Criterion | The Nameplate Generator must be accessible within the web application. The user can create nameplates with it on the web application. |
+
+| FR ID | UC04|
+| --- | --- |
+| Description | The submodel HEBOM is supported by the webapplication  |
+| Originator | User, HEBOM |
+| Fit Criterion | Bills of material can be accessed or created through the application |
+
+| FR ID | UC05|
+| --- | --- |
+| Description | mkDocs is accessible through the web application|
+| Originator | User, mkDOcs |
+| Fit Criterion | Docs are automatically created and linked to AAS??? |
+
+| NFR ID | UC01|
+| --- | --- |
+| Description | The web application can be hosted with GitHub|
+| Originator | Developer Team, GitHub |
+| Fit Criterion | User can access and use web application with GiHub |
+
+| NFR ID | UC02|
+| --- | --- |
+| Description | Source code and system should be easily installed on new host-sytsem|
+| Originator | User |
+| Fit Criterion | With few commands it should be possible to start the application on local systems |
+
+| NFR ID | UC03|
+| --- | --- |
+| Description | Usability should be improved |
+| Originator | User |
+| Fit Criterion | The user should be able to easily understand how the web application works, without looking it up. |
+
+
