@@ -29,7 +29,7 @@ Following Use Cases are defined for the Improvements:
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Der Benutzer kann schnell und effizient auf die Anwendungswerkzeuge zugreifen und diese verwalten. | Die Webapplikation. | Die Anwendung ist auf einem laufenden Server oder HEBOM installiert. | Bestehende Dashboards werden im Dropdown-Menü angezeigt. Neue Dashboards werden hinzugefügt (eine Verbindung zu HEBOM ist erforderlich). | Jeder Endbenutzer der Anwendung. | Wenn der Benutzer das Plus-Symbol drückt, wird ein neues Dashboard erstellt. Wenn der Benutzer auf das Dropdown-Menü klickt, werden alle vorhandenen Dashboards angezeigt. |
+| Der Benutzer kann schnell und effizient auf die Anwendungswerkzeuge zugreifen und diese verwalten. | Die Webapplikation. | Die Anwendung und der AAS-Server laufen. | Bestehende Dashboards werden im Dropdown-Menü angezeigt. Neue Dashboards werden hinzugefügt (eine Verbindung zu HEBOM ist erforderlich). | Jeder Endbenutzer der Anwendung. | Wenn der Benutzer das Plus-Symbol drückt, wird ein neues Dashboard erstellt. Wenn der Benutzer auf das Dropdown-Menü klickt, werden alle vorhandenen Dashboards angezeigt. |
 
 ### **<Use Case 2> Unterstützung von Server-Browsing und URL-Direktaufruf**
 
@@ -46,46 +46,39 @@ Following Use Cases are defined for the Improvements:
 
 
 
-### **<Use Case 4> Integration und Verbesserung des Nameplate-Generators nach IEC 63365**
+### **<Use Case 4> Integration des Nameplate-Generators nach IEC 63365**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Der Benutzer kann den Nameplate-Generator nach IEC 63365 in die Anwendung integrieren und verbessern. | Die Webapplikation. | Der Nameplate-Generator nach IEC 63365 ist verfügbar und kann in die Anwendung integriert werden. | Der Nameplate-Generator ist erfolgreich in die Anwendung integriert und verbessert. | Entwickler oder Administratoren, die für die Integration und Verbesserung des Generators verantwortlich sind. | Wenn die Integration und Verbesserung des Generators in der Anwendung durchgeführt wird. |
+| Der Benutzer kann den Nameplate-Generator nach IEC 63365 in die Anwendung integrieren | Die Webapplikation. | Der Nameplate-Generator nach IEC 63365 ist verfügbar und kann in die Anwendung integriert werden. | Der Nameplate-Generator ist erfolgreich in die Anwendung integriert und kann benutzt werden | Entwickler oder Administratoren | Button? |
 
 
 ### **<Use Case 5> Unterstützung des Submodells „Hierarchical Structures enabling Bills of Material“**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Anwendung unterstützt das Submodell "Hierarchical Structures enabling Bills of Material". | Die Webapplikation. | Das Submodell ist in der Anwendung verfügbar und aktiviert. | Das Submodell wird erfolgreich unterstützt und ermöglicht die Erstellung von Bills of Material.| Entwickler oder Administratoren, die für die Konfiguration und Verwendung des Submodells verantwortlich sind.|Wenn das Submodell in der Anwendung aktiviert wird.|
+| Die Anwendung unterstützt das Submodell "Hierarchical Structures enabling Bills of Material". | Die Webapplikation. | Das Submodell ist in der Anwendung verfügbar und aktiviert. | Das Submodell wird erfolgreich unterstützt und ermöglicht die Erstellung von Bills of Material.| Entwickler oder Administratoren |-|
 
 
 ### **<Use Case 6> Erstellung und Kontext-Verlinkung einer strukturierten Online-Benutzerdokumentation mit mkDocs**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Anwendung erstellt und verlinkt eine strukturierte Online-Benutzerdokumentation mit mkDocs. | Die Webapplikation. | Die Dokumentationsstruktur ist definiert und mkDocs ist in der Anwendung verfügbar. | Die strukturierte Online-Benutzerdokumentation wird erfolgreich erstellt und verlinkt. | Entwickler oder Administratoren, die für die Erstellung und Verlinkung der Dokumentation verantwortlich sind. | Enter in the search function. |Wenn die Dokumentation erstellt und verlinkt wird.|
+| Die Anwendung erstellt und verlinkt eine strukturierte Online-Benutzerdokumentation mit mkDocs. | Die Webapplikation. | Die Dokumentationsstruktur ist definiert und mkDocs ist in der Anwendung verfügbar. | Die strukturierte Online-Benutzerdokumentation wird erfolgreich erstellt und verlinkt. | Entwickler oder Administratoren  |Wenn die Dokumentation erstellt und verlinkt wird.|
 
 
 ### **<Use Case 7> Hosting der Funktionalität im Github-Projekt**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Anwendungsfunktionalität wird im Github-Projekt gehostet. | Die Webapplikation. | Das Github-Projekt ist vorhanden und die Anwendung ist bereit zum Hosting.| Die Anwendungsfunktionalität wird erfolgreich im Github-Projekt gehostet.| Entwickler oder Administratoren, die für das Hosting der Anwendung verantwortlich sind. | Wenn die Anwendungsfunktionalität im Github-Projekt gehostet wird. |
+| Die Anwendungsfunktionalität wird im Github-Projekt gehostet. | Die Webapplikation und GitHub | Das Github-Projekt ist vorhanden und die Anwendung ist bereit zum Hosting.| Die Anwendungsfunktionalität wird erfolgreich im Github-Projekt gehostet.| Entwickler oder Administratoren | User startet Anwendung lokal über GitHub |
 
 
-### **<Use Case 8> Test der Applikation gegen eine diverse AAS-Server-Infrastruktur**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Anwendung wird gegen eine diverse AAS-Server-Infrastruktur getestet.| Die Webapplikation. | Eine diverse AAS-Server-Infrastruktur ist verfügbar und die Anwendung ist bereit zum Testen.| Die Anwendung wird erfolgreich gegen die AAS-Server-Infrastruktur getestet. | Entwickler oder Testautomatisierungsteams, die für das Testen der Anwendung verantwortlich sind. | Wenn der Test gegen die AAS-Server-Infrastruktur gestartet wird. |
-
-
-### **<Use Case 9> Benutzerfreundliche Installation der Webapplikation auf dem Host-System**
+### **<Use Case 8> Benutzerfreundliche Installation der Webapplikation auf dem Host-System**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Webapplikation kann benutzerfreundlich auf dem Host-System installiert werden.| Die Webapplikation.| Das Host-System ist vorbereitet und die Installationsanweisungen sind verfügbar. | Die Webapplikation wird erfolgreich auf dem Host-System installiert. | Endbenutzer oder Administratoren, die für die Installation der Anwendung verantwortlich sind.| Wenn die Installation der Webapplikation auf dem Host-System gestartet wird. |
+| Die Webapplikation kann benutzerfreundlich auf dem Host-System installiert werden.| Die Webapplikation und Host-Sytsem| Das Host-System ist vorbereitet und die Installationsanweisungen sind verfügbar. | Die Webapplikation wird erfolgreich auf dem Host-System installiert. | Endbenutzer | Wenn die Installation der Webapplikation auf dem Host-System gestartet wird. |
 
 
 # Goals
