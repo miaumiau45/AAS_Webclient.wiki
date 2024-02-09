@@ -34,7 +34,7 @@ Das Systemdesign umfasst die folgenden Aspekte:
 Die Benutzeroberfläche des AAS-Webclients ist über einen Webbrowser zugänglich und ermöglicht es Benutzern, mit der Anwendung zu interagieren.
 
 ## 6.2 Backend-Schnittstelle
-Das Backend des AAS-Webclients stellt ein RESTful API bereit, über das Benutzer mit dem System interagieren können.
+Das Backend des AAS-Webclients stellt ein RESTful API bereit, über das Benutzer mit dem System interagieren können. Das Backend ist mit JavaScript implementiert. Daten werden in einer JSOn-Datei gespeichert.
 
 # 7. Datenfluss
 Der Datenfluss im AAS-Webclient umfasst die folgenden Schritte:
