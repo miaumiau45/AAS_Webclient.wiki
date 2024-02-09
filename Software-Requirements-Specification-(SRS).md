@@ -24,6 +24,12 @@ As of now specific shells can not be displayed by simply calling them with their
 4. Donwloading is not possible
 
 3. Use Cases
-| Use ID | Description | Involved roles | System boundary | Precondition | Postcondition on success |Trigger event|
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- | -------------|
-| Der Benutzer kann zwischen dem Standard-"User"-Modus und dem aktuellen "Experten"-Modus umschalten, wodurch nur wesentliche Informationen im "User"-Modus angezeigt werden. | Die Webapplikation. | Die Anwendung ist im "User"-Modus gestartet.| Die dargestellten Informationen werden auf das Wesentliche reduziert. | Jeder Endbenutzer der Anwendung. | Wenn der Benutzer den Modus von "Experten" auf| "User" ändert.|
+|Use Case ID| UC01|
+| --- | --- |
+|Description| |
+|Involved roles| |
+|System boundary| |
+|Precondition| |
+|Postcondition| |
+|Postcondition on success| |
+|Trigger event| |
