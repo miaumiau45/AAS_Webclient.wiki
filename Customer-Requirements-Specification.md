@@ -60,21 +60,14 @@ Following Use Cases are defined for the Improvements:
 | Die Anwendung unterstützt das Submodell "Hierarchical Structures enabling Bills of Material". | Die Webapplikation. | Das Submodell ist in der Anwendung verfügbar und aktiviert. | Das Submodell wird erfolgreich unterstützt und ermöglicht die Erstellung von Bills of Material.| Entwickler oder Administratoren |-|
 
 
-### **<Use Case 6> Erstellung und Kontext-Verlinkung einer strukturierten Online-Benutzerdokumentation mit mkDocs**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Die Anwendung erstellt und verlinkt eine strukturierte Online-Benutzerdokumentation mit mkDocs. | Die Webapplikation. | Die Dokumentationsstruktur ist definiert und mkDocs ist in der Anwendung verfügbar. | Die strukturierte Online-Benutzerdokumentation wird erfolgreich erstellt und verlinkt. | Entwickler oder Administratoren  |Wenn die Dokumentation erstellt und verlinkt wird.|
-
-
-### **<Use Case 7> Hosting der Funktionalität im Github-Projekt**
+### **<Use Case 6> Hosting der Funktionalität im Github-Projekt**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | Die Anwendungsfunktionalität wird im Github-Projekt gehostet. | Die Webapplikation und GitHub | Das Github-Projekt ist vorhanden und die Anwendung ist bereit zum Hosting.| Die Anwendungsfunktionalität wird erfolgreich im Github-Projekt gehostet.| Entwickler oder Administratoren | User startet Anwendung lokal über GitHub |
 
 
-### **<Use Case 8> Benutzerfreundliche Installation der Webapplikation auf dem Host-System**
+### **<Use Case 7> Benutzerfreundliche Installation der Webapplikation auf dem Host-System**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
