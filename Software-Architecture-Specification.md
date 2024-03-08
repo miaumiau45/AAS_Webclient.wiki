@@ -44,6 +44,8 @@ Der Datenfluss im AAS-Webclient umfasst die folgenden Schritte:
 3.	Das Backend kommuniziert mit externen AAS-Servern, um Asset-Daten abzurufen und darzustellen.
 4.	Die Benutzeroberfläche wird aktualisiert, um die abgerufenen Asset-Daten anzuzeigen und dem Benutzer die Auswahl von Assets zu ermöglichen.
 
-# 8. Hierarchical 
-# 8. Fazit
+# 8. Speicherung
+Daten können in einer lokalen JSON Datei gespeichert werden. Diese wird beim Start der Anwendung ausgelesen und im Webclient angezeigt. Erfolgen Änderungen wird auch die JSON Datei geändert.
+
+# 9. Fazit
 Die Architektur des AAS-Webclients wurde entwickelt, um eine effiziente Verwaltung von Assets über eine benutzerfreundliche Benutzeroberfläche zu ermöglichen. Durch die Verwendung von React.js für die Benutzeroberfläche und eines RESTful API-Backends wird eine modulare und skalierbare Architektur gewährleistet, die den Anforderungen des Projekts entspricht.
