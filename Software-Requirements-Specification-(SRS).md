@@ -6,9 +6,7 @@ The purpose of this document is to provide a detailed description of the softwar
 # 2.1 System Overview
 The system provides the user with a graphical user interface with the possibility of sorting products and filtering them by properties. There is a possibility that the user can include his own products by adding his own server.
 
-# 3. Overall Description
-
-# 4. Analyse of the Problems
+# 3. Analyse of the Problems
 
 Following Problems were found:
 
@@ -23,7 +21,7 @@ As of now specific shells can not be displayed by simply calling them with their
 
  4. Donwloading is not possible
 
-# 5. Functional Requirements
+# 4. Functional Requirements
 
 | FR ID | UC01|
 | --- | --- |
