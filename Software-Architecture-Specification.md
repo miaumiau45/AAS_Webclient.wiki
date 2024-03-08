@@ -6,14 +6,15 @@ Der AAS-Webclient ermöglicht die Verwaltung von Assets über eine Benutzeroberf
 
 # 3. Systemüberblick
 ## 3.1 Umgebung
-Der AAS-Webclient ist eine clientseitige Single-Page-Anwendung, die mit React.js entwickelt wurde. Die Anwendung kommuniziert über HTTP(S) mit einem RESTful API-Backend, das die erforderlichen Daten von einem externen AAS-Server abruft.
+Der AAS-Webclient ist eine clientseitige Single-Page-Anwendung, die mit React.js entwickelt wurde. Die Anwendung kommuniziert über HTTP(S) mit einem RESTful (?) API-Backend, das die erforderlichen Daten von einem externen AAS-Server abruft.
 
 ## 3.2 Softwareumgebung
-Die Anwendung wurde mit React.js entwickelt und verwendet JavaScript für die Logik und CSS für das Styling.
+Die Anwendung wurde mit React.js entwickelt und verwendet JavaScript für die Logik und CSS für das Styling. Zusätzlich wurde das Framework Bootsrap verwendet zur weiteren Gestaltung.
 
 # 4. Architektur
 ## 4.1 Architekturkonzept
-Der AAS-Webclient folgt einem clientseitigen Architekturkonzept, bei dem React.js für die Benutzeroberfläche verwendet wird. Die Anwendung kommuniziert über HTTP(S) mit einem RESTful API-Backend, das die erforderlichen Daten von einem externen AAS-Server abruft.
+Der AAS-Webclient folgt einem clientseitigen Architekturkonzept, bei dem React.js für die Benutzeroberfläche verwendet wird. Die Anwendung kommuniziert über HTTP(S) mit einem RESTful (?) API-Backend, das die erforderlichen Daten von einem externen AAS-Server abruft.
+Die Speicherung erfolgt mit JSON in einer speziell dafür vorgesehen Datei.
 
 ## 4.2 Architekturmodell
 Der AAS-Webclient ist in mehrere Komponenten unterteilt, die jeweils spezifische Funktionen erfüllen:
@@ -34,14 +35,15 @@ Das Systemdesign umfasst die folgenden Aspekte:
 Die Benutzeroberfläche des AAS-Webclients ist über einen Webbrowser zugänglich und ermöglicht es Benutzern, mit der Anwendung zu interagieren.
 
 ## 6.2 Backend-Schnittstelle
-Das Backend des AAS-Webclients stellt ein RESTful API bereit, über das Benutzer mit dem System interagieren können. Das Backend ist mit JavaScript implementiert. Daten werden in einer JSOn-Datei gespeichert.
+Das Backend des AAS-Webclients stellt ein RESTful (?) API bereit, über das Benutzer mit dem System interagieren können. Das Backend ist mit JavaScript implementiert. Daten werden in einer JSOn-Datei gespeichert.
 
 # 7. Datenfluss
 Der Datenfluss im AAS-Webclient umfasst die folgenden Schritte:
 1.	Der Benutzer greift über einen Webbrowser auf die Benutzeroberfläche zu.
 2.	Die Benutzeroberfläche interagiert mit dem Backend über das RESTful API, um Daten abzurufen und zu speichern.
-3.	Das Backend kommuniziert mit externen AAS-Servern, um Asset-Daten abzurufen und zu speichern.
+3.	Das Backend kommuniziert mit externen AAS-Servern, um Asset-Daten abzurufen und darzustellen.
 4.	Die Benutzeroberfläche wird aktualisiert, um die abgerufenen Asset-Daten anzuzeigen und dem Benutzer die Auswahl von Assets zu ermöglichen.
 
+# 8. Hierarchical 
 # 8. Fazit
 Die Architektur des AAS-Webclients wurde entwickelt, um eine effiziente Verwaltung von Assets über eine benutzerfreundliche Benutzeroberfläche zu ermöglichen. Durch die Verwendung von React.js für die Benutzeroberfläche und eines RESTful API-Backends wird eine modulare und skalierbare Architektur gewährleistet, die den Anforderungen des Projekts entspricht.
